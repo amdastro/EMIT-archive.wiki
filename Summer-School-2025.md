@@ -1,6 +1,6 @@
 # EMIT Summer School 2025
 
-3 weeks
+This school consisted of a 3-week program open to both local and visiting graduate students. We provide the schedule of each week with a brief description of each activity. When available, we link to slides and materials.
 
 The goal of this program is to provide students an overview of a growing field, opportunities to build community with other scientists, and resources for career development. The school intentionally includes wellness sessions, open discussions, group projects, and breaks to model a balanced and inclusive academic atmosphere. After an overview of material and workshop sessions to learn various science tools and data analysis methods, participants spend the final week role-playing the project of attaining the first multimessenger detection of a massive black hole binary with LISA. 
 
